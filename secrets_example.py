@@ -5,13 +5,13 @@
 """
 
 # Telegram Bot Configuration
-TELEGRAM_TOKEN = "YOUR_TELEGRAM_BOT_TOKEN_HERE"
+TELEGRAM_TOKEN = "8737321338:AAErJRWJkRI0-Skig9n8WOLbgFilXvXJ9mM"
 
 # DeepSeek API Configuration
-DEEPSEEK_API_KEY = "YOUR_DEEPSEEK_API_KEY_HERE"
+DEEPSEEK_API_KEY = "sk-e4cfc5f979be47d682e596e22a7ed85a"
 
 # Admin Configuration (comma-separated user IDs)
-ADMIN_USER_IDS = [123456789, 987654321]  # Замените на ваши реальные ID
+ADMIN_USER_IDS = [5086330084]  # Замените на ваши реальные ID
 
 # Voice Settings
 VOICE_ENABLED = True
